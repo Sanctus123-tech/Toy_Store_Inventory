@@ -7,6 +7,7 @@ class Program
     {
         Console.WriteLine("*************************");
         Console.WriteLine("                         ");
+        Console.WriteLine("       Welcome To        ");
         Console.WriteLine("   TOY STORE INVENTORY   ");
         Console.WriteLine("                         ");
         Console.WriteLine("*************************");
